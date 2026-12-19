@@ -1,0 +1,6 @@
+{
+  "name": "Understanding the Internet",
+  "description": "An interactive digital literacy learning platform for adults explaining how the internet works in plain English with hands-on simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
